@@ -1,0 +1,16 @@
+{
+  "source": "test",
+  "shift": null,
+  "rows_compared": 5000,
+  "drifted_share": 0.207,
+  "drifted_columns": [
+    "V11",
+    "V15",
+    "V22",
+    "V25",
+    "V3",
+    "V4"
+  ],
+  "key_features_drifted": [],
+  "dataset_drift": false
+}

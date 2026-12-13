@@ -1,0 +1,11 @@
+{
+  "source": "requests",
+  "shift": null,
+  "rows_compared": 5000,
+  "drifted_share": 0.034,
+  "drifted_columns": [
+    "V3"
+  ],
+  "key_features_drifted": [],
+  "dataset_drift": false
+}

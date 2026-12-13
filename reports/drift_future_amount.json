@@ -1,0 +1,20 @@
+{
+  "source": "future",
+  "shift": "amount",
+  "rows_compared": 5000,
+  "drifted_share": 0.276,
+  "drifted_columns": [
+    "V11",
+    "V15",
+    "V22",
+    "V25",
+    "V26",
+    "V3",
+    "V4",
+    "log_amount"
+  ],
+  "key_features_drifted": [
+    "log_amount"
+  ],
+  "dataset_drift": true
+}

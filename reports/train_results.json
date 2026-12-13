@@ -1,0 +1,197 @@
+{
+  "data_version": "76274b691b16",
+  "git_sha": "194e394",
+  "target_recall": 0.8,
+  "splits": [
+    {
+      "split": "train",
+      "rows": 142403,
+      "frauds": 269,
+      "fraud_rate_%": 0.189,
+      "hours": "0.0-23.5"
+    },
+    {
+      "split": "val",
+      "rows": 42721,
+      "frauds": 99,
+      "fraud_rate_%": 0.232,
+      "hours": "23.5-35.1"
+    },
+    {
+      "split": "test",
+      "rows": 56961,
+      "frauds": 72,
+      "fraud_rate_%": 0.126,
+      "hours": "35.1-42.0"
+    },
+    {
+      "split": "future",
+      "rows": 42722,
+      "frauds": 52,
+      "fraud_rate_%": 0.122,
+      "hours": "42.0-48.0"
+    }
+  ],
+  "champion": {
+    "name": "xgb_undersample_1to50",
+    "version": 1
+  },
+  "runs": [
+    {
+      "name": "logreg_balanced",
+      "run_id": "af629915af734c15bcc0e4970794a413",
+      "model_uri": "models:/m-54eb5771c4524372b3274a58433c6213",
+      "threshold": 0.9999998923718929,
+      "val": {
+        "pr_auc": 0.8454375242180964,
+        "precision": 0.851063829787234,
+        "recall": 0.8080808080808081,
+        "tp": 80,
+        "fp": 14,
+        "fn": 19,
+        "frauds_caught_per_10k": 18.726153414011844,
+        "frauds_missed_per_10k": 4.447461435827813,
+        "good_customers_flagged_per_10k": 3.2770768474520726
+      },
+      "test": {
+        "pr_auc": 0.7698823213389197,
+        "precision": 0.9534883720930233,
+        "recall": 0.5694444444444444,
+        "tp": 41,
+        "fp": 2,
+        "fn": 31,
+        "frauds_caught_per_10k": 7.1979073401099,
+        "frauds_missed_per_10k": 5.442320183985534,
+        "good_customers_flagged_per_10k": 0.35111743122487316
+      },
+      "test_ci": {
+        "precision_95ci": [
+          0.886,
+          1.0
+        ],
+        "pr_auc_95ci": [
+          0.668,
+          0.864
+        ]
+      },
+      "train_seconds": 0.3
+    },
+    {
+      "name": "xgb_scale_pos_weight",
+      "run_id": "56c18ac630174d66aa7e5d1114945a70",
+      "model_uri": "models:/m-72c163be0007486b943089d5721bce3c",
+      "threshold": 0.8758760094642639,
+      "val": {
+        "pr_auc": 0.8111508891986083,
+        "precision": 0.8247422680412371,
+        "recall": 0.8080808080808081,
+        "tp": 80,
+        "fp": 17,
+        "fn": 19,
+        "frauds_caught_per_10k": 18.726153414011844,
+        "frauds_missed_per_10k": 4.447461435827813,
+        "good_customers_flagged_per_10k": 3.979307600477517
+      },
+      "test": {
+        "pr_auc": 0.7718937864191907,
+        "precision": 0.8571428571428571,
+        "recall": 0.75,
+        "tp": 54,
+        "fp": 9,
+        "fn": 18,
+        "frauds_caught_per_10k": 9.480170643071576,
+        "frauds_missed_per_10k": 3.1600568810238583,
+        "good_customers_flagged_per_10k": 1.5800284405119291
+      },
+      "test_ci": {
+        "precision_95ci": [
+          0.759,
+          0.937
+        ],
+        "pr_auc_95ci": [
+          0.669,
+          0.862
+        ]
+      },
+      "train_seconds": 1.7
+    },
+    {
+      "name": "xgb_unweighted",
+      "run_id": "f86fc06578094b14ac677423073072fa",
+      "model_uri": "models:/m-a920c76af30e4668af09d4ba89672037",
+      "threshold": 0.3271386921405792,
+      "val": {
+        "pr_auc": 0.8355395797300023,
+        "precision": 0.8695652173913043,
+        "recall": 0.8080808080808081,
+        "tp": 80,
+        "fp": 12,
+        "fn": 19,
+        "frauds_caught_per_10k": 18.726153414011844,
+        "frauds_missed_per_10k": 4.447461435827813,
+        "good_customers_flagged_per_10k": 2.8089230121017765
+      },
+      "test": {
+        "pr_auc": 0.7953611057094132,
+        "precision": 0.7941176470588235,
+        "recall": 0.75,
+        "tp": 54,
+        "fp": 14,
+        "fn": 18,
+        "frauds_caught_per_10k": 9.480170643071576,
+        "frauds_missed_per_10k": 3.1600568810238583,
+        "good_customers_flagged_per_10k": 2.457822018574112
+      },
+      "test_ci": {
+        "precision_95ci": [
+          0.697,
+          0.886
+        ],
+        "pr_auc_95ci": [
+          0.701,
+          0.879
+        ]
+      },
+      "train_seconds": 1.3
+    },
+    {
+      "name": "xgb_undersample_1to50",
+      "run_id": "f2d29423680847d68c2066e680a5ca21",
+      "model_uri": "models:/m-14d16e1780e54b01ac6901acad4380ce",
+      "threshold": 0.31707894802093506,
+      "val": {
+        "pr_auc": 0.8554268588286393,
+        "precision": 0.8526315789473684,
+        "recall": 0.8181818181818182,
+        "tp": 81,
+        "fp": 14,
+        "fn": 18,
+        "frauds_caught_per_10k": 18.960230331686994,
+        "frauds_missed_per_10k": 4.213384518152665,
+        "good_customers_flagged_per_10k": 3.2770768474520726
+      },
+      "test": {
+        "pr_auc": 0.7740995817783556,
+        "precision": 0.84375,
+        "recall": 0.75,
+        "tp": 54,
+        "fp": 10,
+        "fn": 18,
+        "frauds_caught_per_10k": 9.480170643071576,
+        "frauds_missed_per_10k": 3.1600568810238583,
+        "good_customers_flagged_per_10k": 1.7555871561243659
+      },
+      "test_ci": {
+        "precision_95ci": [
+          0.75,
+          0.931
+        ],
+        "pr_auc_95ci": [
+          0.674,
+          0.872
+        ]
+      },
+      "train_seconds": 0.5
+    }
+  ]
+}

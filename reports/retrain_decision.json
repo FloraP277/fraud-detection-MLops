@@ -1,0 +1,29 @@
+{
+  "champion_version": 1,
+  "challenger_version": 2,
+  "compared_on": "future window (42722 tx, 52 frauds)",
+  "champion": {
+    "pr_auc": 0.740095829026469,
+    "precision": 0.8604651162790697,
+    "recall": 0.7115384615384616,
+    "tp": 37,
+    "fp": 6,
+    "fn": 15,
+    "frauds_caught_per_10k": 8.660643228313281,
+    "frauds_missed_per_10k": 3.511071579045925,
+    "good_customers_flagged_per_10k": 1.4044286316183698
+  },
+  "challenger": {
+    "pr_auc": 0.7596061477985404,
+    "precision": 0.7358490566037735,
+    "recall": 0.75,
+    "tp": 39,
+    "fp": 14,
+    "fn": 13,
+    "frauds_caught_per_10k": 9.128786105519405,
+    "frauds_missed_per_10k": 3.0429287018398017,
+    "good_customers_flagged_per_10k": 3.2770001404428633
+  },
+  "promoted": true,
+  "reason": "challenger wins on PR-AUC without losing recall"
+}
