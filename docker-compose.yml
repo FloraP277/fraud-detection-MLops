@@ -1,0 +1,30 @@
+# docker compose run --rm trainer   # trains + registers the champion (needs data/creditcard.csv)
+# docker compose up api mlflow      # API on :8000, MLflow UI on :5000
+services:
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.18.1
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////store/mlflow.db --artifacts-destination /store/artifacts
+    ports: ["5000:5000"]
+    volumes: ["mlstore:/store"]
+
+  trainer:
+    build: .
+    command: python -m fraud.train
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      FRAUD_DATA: /app/data/creditcard.csv
+    volumes: ["./data:/app/data:ro", "./reports:/app/reports"]
+    depends_on: [mlflow]
+    profiles: ["train"]
+
+  api:
+    build: .
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      REQUEST_LOG: /app/logs/requests.jsonl
+    ports: ["8000:8000"]
+    volumes: ["./logs:/app/logs"]
+    depends_on: [mlflow]
+
+volumes:
+  mlstore:

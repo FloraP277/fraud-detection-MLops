@@ -1,0 +1,13 @@
+.env
+data/*.csv
+data/*.zip
+mlflow.db
+mlruns/
+mlartifacts/
+logs/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+reports/*.html
+!reports/drift_future_behaviour.html
